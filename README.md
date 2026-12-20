@@ -10,12 +10,14 @@ To write a C Program to perform the basic left shift operation for 44 integer nu
 5.	Stop the program.
 
 ## PROGRAM
+<img width="735" height="246" alt="Screenshot 2026-12-21 001746" src="https://github.com/user-attachments/assets/52cf436b-c913-4184-966c-23f0d9afc36b" />
 
 ## OUTPUT
 
 
 
 
+<img width="237" height="61" alt="Screenshot 2026-12-21 001757" src="https://github.com/user-attachments/assets/3cc975e3-a551-4964-b7f7-d01d79ede56c" />
 
 
 
@@ -48,8 +50,10 @@ Write a C Program to check whether the two numbers are equal or not using simple
 
 ## PROGRAM
 
+<img width="672" height="452" alt="Screenshot 2026-12-21 002126" src="https://github.com/user-attachments/assets/4b885991-6cf7-442a-8822-ca5b5a3d75d4" />
 
 ## OUTPUT
+<img width="582" height="100" alt="Screenshot 2026-12-21 002132" src="https://github.com/user-attachments/assets/0a1486c1-52c4-49f8-a245-2a2687790d4c" />
            
 ## RESULT
 
@@ -70,10 +74,12 @@ Write a C Program to convert the given string into lowercase.
 5.	Stop the program.
 
 ## PROGRAM
+<img width="662" height="497" alt="Screenshot 2026-12-21 005727" src="https://github.com/user-attachments/assets/8e9b12f8-5ccc-4a02-848a-6670d5c890d2" />
 
 ## OUTPUT
 
 
+<img width="331" height="122" alt="Screenshot 2026-12-21 005733" src="https://github.com/user-attachments/assets/16141e1f-1e1d-4094-9cb8-a2b62fd34590" />
 
 
 ## RESULT
@@ -95,10 +101,12 @@ Write a C Program to count the total number of words in a given string using do 
 6.	Stop the program.
 
 ## PROGRAM
+<img width="721" height="707" alt="Screenshot 2026-12-21 005953" src="https://github.com/user-attachments/assets/aa0adeee-2edc-4bdd-823d-2712abde5dbc" />
 
 ## OUTPUT
 
 
+<img width="350" height="72" alt="Screenshot 2026-12-21 005959" src="https://github.com/user-attachments/assets/0a042575-e942-450e-b62c-f81eec250da4" />
 
 
 
@@ -130,9 +138,11 @@ Step 8: End the program.
 
 ## PROGRAM
 
+<img width="707" height="705" alt="Screenshot 2026-12-21 010250" src="https://github.com/user-attachments/assets/ea041a68-513a-45d9-8b12-569b9df9623b" />
 
 ## OUTPUT
  
+<img width="391" height="115" alt="Screenshot 2026-12-21 010257" src="https://github.com/user-attachments/assets/5b7d4168-623f-4673-a848-17cf73f316ee" />
 
 ## RESULT
 Thus the C Program to compare two strings without using strcmp() has been executed successfully.
